@@ -176,8 +176,8 @@ const StoreContextProvider = ({ children }) => {
 
             if (res && res.data) {
 
-                setHotels(res.data);
-                const dynamicSearchItems = createSearchItemsFromHotels(res.data);
+                setHotels(res.data.results);
+                const dynamicSearchItems = createSearchItemsFromHotels(res.data.results);
                 setSearchItems(dynamicSearchItems);
 
             } else {
