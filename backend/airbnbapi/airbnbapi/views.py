@@ -2,7 +2,7 @@
 from rest_framework import generics , viewsets ,mixins
 from users.permissions import IsSuperUser , IsSuperUserOrReadOnly
 from rest_framework.authentication import BasicAuthentication
-# from .authentication import AdminAuthentication
+
 from rest_framework_simplejwt.authentication import JWTAuthentication
 from listings.models import HotelsListing
 from listings.serializers import HotelsListingSerializer

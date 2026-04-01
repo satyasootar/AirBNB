@@ -5,3 +5,4 @@ migrations/
 .vscode/
 airbnbapi/backup.sql
 staticfiles
+venv-linux
