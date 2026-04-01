@@ -172,7 +172,7 @@ const StoreContextProvider = ({ children }) => {
     const fetchHotels = async () => {
         try {
 
-            let res = await axiosInstance.get("/api/listings/hotels")
+            let res = await axiosInstance.get("/api/listings/")
 
             if (res && res.data) {
 
