@@ -172,12 +172,12 @@ const StoreContextProvider = ({ children }) => {
     const fetchHotels = async () => {
         try {
 
-            let res = await axiosInstance.get("/api/listings/")
+            let res = await axiosInstance.get("/api/listings/hotels/")
 
             if (res && res.data) {
 
-                setHotels(res.data.results);
-                const dynamicSearchItems = createSearchItemsFromHotels(res.data.results);
+                setHotels(res.data);
+                const dynamicSearchItems = createSearchItemsFromHotels(res.data);
                 setSearchItems(dynamicSearchItems);
 
             } else {
